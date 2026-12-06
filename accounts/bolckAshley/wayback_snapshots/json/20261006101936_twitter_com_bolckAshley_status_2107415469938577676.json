@@ -1,0 +1,579 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2089731543006613504",
+          "name": "test (us,en)"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2089732538029793280",
+          "name": "test (other,en)"
+        }
+      }
+    ],
+    "conversation_id": "2107415469938577676",
+    "created_at": "2026-10-06T10:19:36.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T11:19:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107415469938577676"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1804660997585833984",
+          "start": 3,
+          "username": "PA_Solidarity"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107415469938577676",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106388085789323415",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PA_Solidarity: Brazil votes tomorrow.\n\nWhat Brazilians decide will be read far beyond Brazil, as a test of whether democracy can delive…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1350,
+        "media_key": "3_2106384518076665856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTthjyBXkAAtLmv.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089731543006613504",
+              "name": "test (us,en)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089732538029793280",
+              "name": "test (other,en)"
+            }
+          }
+        ],
+        "conversation_id": "2107415469938577676",
+        "created_at": "2026-10-06T10:19:36.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T11:19:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107415469938577676"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1804660997585833984",
+              "start": 3,
+              "username": "PA_Solidarity"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107415469938577676",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106388085789323415",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PA_Solidarity: Brazil votes tomorrow.\n\nWhat Brazilians decide will be read far beyond Brazil, as a test of whether democracy can delive…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106384518076665856"
+          ]
+        },
+        "author_id": "1804660997585833984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Brazilian 35th president.",
+              "id": "862070591737675776",
+              "name": "Luiz Inácio \"Lula\" da Silva"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Geraldo Alckmin",
+              "id": "921109493823422464",
+              "name": "Geraldo Alckmin"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Brazilian 35th president.",
+              "id": "862070591737675776",
+              "name": "Luiz Inácio \"Lula\" da Silva"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Geraldo Alckmin",
+              "id": "921109493823422464",
+              "name": "Geraldo Alckmin"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazilian 35th president.",
+              "id": "862070591737675776",
+              "name": "Luiz Inácio \"Lula\" da Silva"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Geraldo Alckmin",
+              "id": "921109493823422464",
+              "name": "Geraldo Alckmin"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1455305940291375106",
+              "name": "Brazil politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488973753274929152",
+              "name": "Political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518653237720625152",
+              "name": "Brazil political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940800985427968",
+              "name": "Brazil political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089731543006613504",
+              "name": "test (us,en)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089732538029793280",
+              "name": "test (other,en)"
+            }
+          }
+        ],
+        "conversation_id": "2106388085789323415",
+        "created_at": "2026-10-03T14:17:09.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T15:17:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106388085789323415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 190,
+              "id": "39522911",
+              "start": 181,
+              "username": "ptbrasil"
+            },
+            {
+              "end": 209,
+              "id": "70952138",
+              "start": 195,
+              "username": "PSBNacional40"
+            },
+            {
+              "end": 226,
+              "id": "2670726740",
+              "start": 214,
+              "username": "LulaOficial"
+            },
+            {
+              "end": 263,
+              "id": "74215006",
+              "start": 248,
+              "username": "geraldoalckmin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/riYoGu6ngc",
+              "end": 299,
+              "expanded_url": "https://x.com/PA_Solidarity/status/2106388085789323415/photo/1",
+              "media_key": "3_2106384518076665856",
+              "start": 276,
+              "url": "https://t.co/riYoGu6ngc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106388085789323415",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2106384518076665856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 190,
+                "id": "39522911",
+                "start": 181,
+                "username": "ptbrasil"
+              },
+              {
+                "end": 209,
+                "id": "70952138",
+                "start": 195,
+                "username": "PSBNacional40"
+              },
+              {
+                "end": 226,
+                "id": "2670726740",
+                "start": 214,
+                "username": "LulaOficial"
+              },
+              {
+                "end": 263,
+                "id": "74215006",
+                "start": 248,
+                "username": "geraldoalckmin"
+              }
+            ]
+          },
+          "text": "Brazil votes tomorrow.\n\nWhat Brazilians decide will be read far beyond Brazil, as a test of whether democracy can deliver for the people it serves.\n\nGood luck to our sister parties @ptbrasil and @PSBNacional40, to @LulaOficial and his running mate @geraldoalckmin. Boa sorte, companheiras e companheiros."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 130,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "Brazil votes tomorrow.\n\nWhat Brazilians decide will be read far beyond Brazil, as a test of whether democracy can deliver for the people it serves.\n\nGood luck to our sister parties @ptbrasil and @PSBNacional40, to @LulaOficial and his running mate @geraldoalckmin. Boa sorte, https://t.co/riYoGu6ngc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n親友ちゃん：@yuki40582 @Usam8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 80,
+                "username": "yuki40582"
+              },
+              {
+                "end": 100,
+                "start": 91,
+                "username": "Usam8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2107415479644242204",
+        "name": "アシェー",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1790430700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103821100610473984/igO-lrb4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4816,
+          "following_count": 2281,
+          "like_count": 44968,
+          "listed_count": 33,
+          "media_count": 2267,
+          "tweet_count": 25544
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-22T23:42:03.000Z",
+        "description": "Over 140 socialist, social democratic, and labour parties. We believe in the power of international solidarity. Together, we pursue peace, justice, and freedom.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "progressive-alliance.info",
+                "end": 23,
+                "expanded_url": "https://progressive-alliance.info",
+                "start": 0,
+                "url": "https://t.co/FKo5fW1ere"
+              }
+            ]
+          }
+        },
+        "id": "1804660997585833984",
+        "is_identity_verified": true,
+        "location": "Berlin, Germany",
+        "most_recent_tweet_id": "2107397883272348121",
+        "name": "Progressive Alliance",
+        "pinned_tweet_id": "2106388085789323415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1804660997585833984/1724064566",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1825485213666770944/H_8eeQ-2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1771,
+          "following_count": 632,
+          "like_count": 600,
+          "listed_count": 18,
+          "media_count": 191,
+          "tweet_count": 695
+        },
+        "url": "https://t.co/FKo5fW1ere",
+        "username": "PA_Solidarity",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A genre for books, like Fiction",
+          "id": "85",
+          "name": "Book Genre"
+        },
+        "entity": {
+          "description": "Politics and current events",
+          "id": "859532947380084738",
+          "name": "Politics & current events books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics and current events",
+          "id": "859532947380084738",
+          "name": "Politics & current events books"
+        }
+      }
+    ],
+    "conversation_id": "2124369056811864329",
+    "created_at": "2026-11-22T05:07:06.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T06:07:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124369056811864329"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/LiWen_ChinaHK/…",
+          "end": 106,
+          "expanded_url": "https://twitter.com/LiWen_ChinaHK/status/2124027961473151038",
+          "start": 83,
+          "url": "https://t.co/PNlX6RvDcp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124369056811864329",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124027961473151038",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "然後即便現代激進左翼對於艾伯特恨之入骨，他們依舊會在現代政治中選擇跟艾伯特反倒很相似的那些政治家😇\n我看那些「主權社會主義者」確實是更接近一點所謂的「舊社民黨」啊🧊 https://t.co/PNlX6RvDcp"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Politics and current events",
+              "id": "859532947380084738",
+              "name": "Politics & current events books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics and current events",
+              "id": "859532947380084738",
+              "name": "Politics & current events books"
+            }
+          }
+        ],
+        "conversation_id": "2124369056811864329",
+        "created_at": "2026-11-22T05:07:06.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T06:07:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124369056811864329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/LiWen_ChinaHK/…",
+              "end": 106,
+              "expanded_url": "https://twitter.com/LiWen_ChinaHK/status/2124027961473151038",
+              "start": 83,
+              "url": "https://t.co/PNlX6RvDcp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124369056811864329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124027961473151038",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "然後即便現代激進左翼對於艾伯特恨之入骨，他們依舊會在現代政治中選擇跟艾伯特反倒很相似的那些政治家😇\n我看那些「主權社會主義者」確實是更接近一點所謂的「舊社民黨」啊🧊 https://t.co/PNlX6RvDcp"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1511570647884861441",
+        "conversation_id": "2124027961473151038",
+        "created_at": "2026-11-21T06:31:43.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T07:31:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124027961473151038"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shtlnd_/status…",
+              "end": 139,
+              "expanded_url": "https://twitter.com/shtlnd_/status/2123825058107867284",
+              "start": 116,
+              "url": "https://t.co/j37oPupMCq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124027961473151038",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 372,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123825058107867284",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "话说SPD本P，尽管现在完全就是一些职业政治家一起搅和的挂名S的自由派政党，但他们也从来不敢在党级承认说就是他们这帮人害死了罗莎。除去要继承遗产之外，就是镇压魏玛左翼的行径差点把SPD自己也杀了，还把我们带进了希特勒掌权的世界线。 https://t.co/j37oPupMCq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2124369056811864329",
+        "name": "アシェー🌹",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791893828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981734825803776/5GCIFJWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4936,
+          "following_count": 2290,
+          "like_count": 46151,
+          "listed_count": 36,
+          "media_count": 2378,
+          "tweet_count": 26441
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:05:18.000Z",
+        "description": "比社民更左",
+        "id": "1511570647884861441",
+        "is_identity_verified": false,
+        "location": "怀仁堂😤",
+        "most_recent_tweet_id": "2124310188119494946",
+        "name": "Akuta",
+        "pinned_tweet_id": "1594014997255901185",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511570647884861441/1670037241",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1551197631879135234/HEEuSnaz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 226,
+          "following_count": 1165,
+          "like_count": 23348,
+          "listed_count": 2,
+          "media_count": 458,
+          "tweet_count": 3972
+        },
+        "url": "",
+        "username": "LiWen_ChinaHK",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

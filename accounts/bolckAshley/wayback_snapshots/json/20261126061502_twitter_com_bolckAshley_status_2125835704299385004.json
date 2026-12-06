@@ -1,0 +1,504 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2125835704299385004",
+    "created_at": "2026-11-26T06:15:02.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T07:15:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125835704299385004"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1126991699815882753",
+          "start": 3,
+          "username": "TrueSlazac"
+        },
+        {
+          "end": 26,
+          "id": "1294570215255113728",
+          "start": 16,
+          "username": "Runewaver"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125835704299385004",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125722005970510051",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TrueSlazac: @Runewaver Really trying to figure out how the party which unilaterally cancelled future elections is \"democrat\" in any way…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 94,
+        "media_key": "3_2125721928027541505",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAU1LtXEAEtxxs.png",
+        "width": 136
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2125835704299385004",
+        "created_at": "2026-11-26T06:15:02.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T07:15:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125835704299385004"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1126991699815882753",
+              "start": 3,
+              "username": "TrueSlazac"
+            },
+            {
+              "end": 26,
+              "id": "1294570215255113728",
+              "start": 16,
+              "username": "Runewaver"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125835704299385004",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125722005970510051",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TrueSlazac: @Runewaver Really trying to figure out how the party which unilaterally cancelled future elections is \"democrat\" in any way…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125721928027541505"
+          ]
+        },
+        "author_id": "1126991699815882753",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2125496838124105771",
+        "created_at": "2026-11-25T22:43:14.000Z",
+        "display_text_range": [
+          11,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T23:43:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125722005970510051"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1294570215255113728",
+              "start": 0,
+              "username": "Runewaver"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Mz7DtZENYE",
+              "end": 147,
+              "expanded_url": "https://x.com/TrueSlazac/status/2125722005970510051/photo/1",
+              "media_key": "3_2125721928027541505",
+              "start": 124,
+              "url": "https://t.co/Mz7DtZENYE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125722005970510051",
+        "in_reply_to_user_id": "1294570215255113728",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125721928027541505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1076,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125496838124105771",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Runewaver Really trying to figure out how the party which unilaterally cancelled future elections is \"democrat\" in any way https://t.co/Mz7DtZENYE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2125835704299385004",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791893828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981734825803776/5GCIFJWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4941,
+          "following_count": 2289,
+          "like_count": 46275,
+          "listed_count": 36,
+          "media_count": 2390,
+          "tweet_count": 26563
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-10T23:25:34.000Z",
+        "description": "ultraliberal neoradical cosmopolitan",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCCT1x…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/channel/UCCT1xfezffPbGsE271xIVKA",
+                "start": 0,
+                "url": "https://t.co/GhxBfpWS0v"
+              }
+            ]
+          }
+        },
+        "id": "1126991699815882753",
+        "is_identity_verified": false,
+        "location": "Paris",
+        "most_recent_tweet_id": "2125756109260734527",
+        "name": "Slazac 🇪🇺🇺🇦🇹🇼🌐",
+        "pinned_tweet_id": "1988949327713374719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1126991699815882753/1775116385",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039612013274669056/4DwzlU03_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61743,
+          "following_count": 4141,
+          "like_count": 163161,
+          "listed_count": 603,
+          "media_count": 16139,
+          "tweet_count": 104508
+        },
+        "url": "https://t.co/GhxBfpWS0v",
+        "username": "TrueSlazac",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-15T09:42:54.000Z",
+        "description": "Socialismo del Tecera Pocision/Getululismo\nMorena-MLP-Libre-FSLN-PH-PSUV-RC-PT-PJ-FA-MAS-PCCh\n理论化学入门/拉美现代当代政治趣味\n偶像梦幻祭/pjsk\n中文/English/Español\n想要一面Wiphala",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mobile.twitter.com/Runewaver",
+                "end": 23,
+                "expanded_url": "https://mobile.twitter.com/Runewaver",
+                "start": 0,
+                "url": "https://t.co/faTILGBade"
+              }
+            ]
+          }
+        },
+        "id": "1294570215255113728",
+        "is_identity_verified": false,
+        "location": "私立梦之咲学园",
+        "most_recent_tweet_id": "2125806435212878175",
+        "name": "ROK🏳️‍🌈🇧🇴🇦🇷🇮🇪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1294570215255113728/1736113883",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1772223957502185472/tBjfpGqW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1698,
+          "following_count": 426,
+          "like_count": 15880,
+          "listed_count": 4,
+          "media_count": 712,
+          "tweet_count": 4238
+        },
+        "url": "https://t.co/faTILGBade",
+        "username": "Runewaver",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

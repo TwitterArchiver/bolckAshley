@@ -1,0 +1,772 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile",
+          "id": "848985956778561538",
+          "name": "Mobile"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      }
+    ],
+    "conversation_id": "2125247586999411193",
+    "created_at": "2026-11-24T15:18:04.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T16:18:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125247586999411193"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "430306392",
+          "start": 3,
+          "username": "TutaPrivacy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125247586999411193",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125226962058616858",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TutaPrivacy: 🚨 38 DAYS LEFT UNTIL GOOGLE LOCKS DOWN YOUR ANDROID. 🚨\n\nWhat this means:\n\n❌ Apps from F-Droid &amp; independent devs get block…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 739,
+        "media_key": "3_2125224351628664832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5QSbLWIAAroxS.png",
+        "width": 592
+      },
+      {
+        "height": 1123,
+        "media_key": "3_2125224368103981056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5QTYjXgAAQrCR.jpg",
+        "width": 1033
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2125247586999411193",
+        "created_at": "2026-11-24T15:18:04.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:18:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125247586999411193"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "430306392",
+              "start": 3,
+              "username": "TutaPrivacy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125247586999411193",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125226962058616858",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TutaPrivacy: 🚨 38 DAYS LEFT UNTIL GOOGLE LOCKS DOWN YOUR ANDROID. 🚨\n\nWhat this means:\n\n❌ Apps from F-Droid &amp; independent devs get block…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125224351628664832",
+            "3_2125224368103981056"
+          ]
+        },
+        "author_id": "430306392",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Google - AI",
+              "id": "10050907858",
+              "name": "Google - AI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1238186761110433792",
+              "name": "Mobile development"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1238187952997462016",
+              "name": "Android development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1238186761110433792",
+              "name": "Mobile development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1238187952997462016",
+              "name": "Android development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2125226962058616858",
+        "created_at": "2026-11-24T13:56:07.000Z",
+        "display_text_range": [
+          0,
+          284
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:46:00.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125224416560685286",
+          "2125226962058616858"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/t6FmAJoXrm",
+              "end": 308,
+              "expanded_url": "https://x.com/TutaPrivacy/status/2125226962058616858/photo/1",
+              "media_key": "3_2125224351628664832",
+              "start": 285,
+              "url": "https://t.co/t6FmAJoXrm"
+            },
+            {
+              "display_url": "pic.x.com/t6FmAJoXrm",
+              "end": 308,
+              "expanded_url": "https://x.com/TutaPrivacy/status/2125226962058616858/photo/2",
+              "media_key": "3_2125224368103981056",
+              "start": 285,
+              "url": "https://t.co/t6FmAJoXrm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125226962058616858",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125224351628664832"
+          },
+          {
+            "media_key": "3_2125224368103981056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 558,
+                "start": 551,
+                "tag": "Google"
+              },
+              {
+                "end": 621,
+                "start": 613,
+                "tag": "Android"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 689,
+                "id": "1111324340136534016",
+                "start": 678,
+                "username": "GrapheneOS"
+              },
+              {
+                "end": 705,
+                "id": "176553285",
+                "start": 690,
+                "username": "calyxinstitute"
+              },
+              {
+                "end": 721,
+                "id": "805871237117317122",
+                "start": 706,
+                "username": "LineageAndroid"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keepandroidopen.org/cta/",
+                "end": 486,
+                "expanded_url": "https://keepandroidopen.org/cta/",
+                "start": 463,
+                "url": "https://t.co/KHXuoXhm2W"
+              },
+              {
+                "display_url": "tuta.com/blog/android-s…",
+                "end": 765,
+                "expanded_url": "https://tuta.com/blog/android-side-load-apps-google",
+                "start": 742,
+                "url": "https://t.co/c89lutjb4k"
+              }
+            ]
+          },
+          "text": "🚨 38 DAYS LEFT UNTIL GOOGLE LOCKS DOWN YOUR ANDROID. 🚨\n\nWhat this means:\n\n❌ Apps from F-Droid & independent devs get blocked unless the developer registers & hands over ID to Google.\n\n❌ To install unverified apps, you'll need to enable Developer Mode, restart your phone & WAIT 24 HOURS.\n\nMore than 300,000 people have signed the petition & over 70 organizations - including us at Tuta - have signed the open letter against it.\n\nMake your voice heard & SAY NO 👉  https://t.co/KHXuoXhm2W\n\nGoogle’s Android is becoming Apple: Your device, their rules.\n\n#Google MUST NOT decide what you can & can't download on YOUR #Android device.\n\nNow, it’s time to switch to open alternatives: @GrapheneOS @calyxinstitute @LineageAndroid  ✊\n\nFind out more 👉 https://t.co/c89lutjb4k"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 1345,
+          "like_count": 60,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "🚨 38 DAYS LEFT UNTIL GOOGLE LOCKS DOWN YOUR ANDROID. 🚨\n\nWhat this means:\n\n❌ Apps from F-Droid &amp; independent devs get blocked unless the developer registers &amp; hands over ID to Google.\n\n❌ To install unverified apps, you'll need to enable Developer Mode, restart your phone &amp; https://t.co/t6FmAJoXrm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2125247586999411193",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791893828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981734825803776/5GCIFJWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4938,
+          "following_count": 2290,
+          "like_count": 46231,
+          "listed_count": 36,
+          "media_count": 2387,
+          "tweet_count": 26512
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-12-07T00:46:19.000Z",
+        "description": "Tuta is secure email, calendar & drive service with quantum-safe encryption. Open-source & forever free. Visit us 👉  https://t.co/KgiAsFMp6x Need help? @TutaSupport",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 164,
+                "start": 152,
+                "username": "TutaSupport"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tuta.com",
+                "end": 140,
+                "expanded_url": "http://tuta.com",
+                "start": 117,
+                "url": "https://t.co/KgiAsFMp6x"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tuta.com",
+                "end": 23,
+                "expanded_url": "https://tuta.com",
+                "start": 0,
+                "url": "https://t.co/jrmtjvXcHi"
+              }
+            ]
+          }
+        },
+        "id": "430306392",
+        "is_identity_verified": false,
+        "location": "Hanover (Germany)",
+        "most_recent_tweet_id": "2125226962058616858",
+        "name": "Tuta",
+        "pinned_tweet_id": "2105538995748786447",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/430306392/1777538147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067186966106345472/RNhO9An2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 126617,
+          "following_count": 25475,
+          "like_count": 4213,
+          "listed_count": 1056,
+          "media_count": 2273,
+          "tweet_count": 15817
+        },
+        "url": "https://t.co/jrmtjvXcHi",
+        "username": "TutaPrivacy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

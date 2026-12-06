@@ -1,0 +1,440 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1938291282834591744",
+          "name": "Zohran Mamdani"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "id": "1938291282834591744",
+          "name": "Zohran Mamdani"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      }
+    ],
+    "conversation_id": "2120429847608795189",
+    "created_at": "2026-11-11T08:14:06.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T09:14:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120429847608795189"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1120750848404000769",
+          "start": 3,
+          "username": "FrenchRapUS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120429847608795189",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2186
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120226970957172886",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FrenchRapUS: 🚨 C’EST TOUT SIMPLEMENT HISTORIQUE ! \n\nDepuis la nomination du maire musulman Zohran Mamdani, la ville de New-York vient d…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 735,
+        "media_key": "3_2120226965529489408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyPMROW8AAIozu.jpg",
+        "width": 732
+      },
+      {
+        "height": 759,
+        "media_key": "3_2120226965542010881",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyPMRRWAAEOLnq.jpg",
+        "width": 756
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1938291282834591744",
+              "name": "Zohran Mamdani"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1938291282834591744",
+              "name": "Zohran Mamdani"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          }
+        ],
+        "conversation_id": "2120429847608795189",
+        "created_at": "2026-11-11T08:14:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T09:14:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120429847608795189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1120750848404000769",
+              "start": 3,
+              "username": "FrenchRapUS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120429847608795189",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2186
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120226970957172886",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FrenchRapUS: 🚨 C’EST TOUT SIMPLEMENT HISTORIQUE ! \n\nDepuis la nomination du maire musulman Zohran Mamdani, la ville de New-York vient d…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120226965529489408",
+            "3_2120226965542010881"
+          ]
+        },
+        "author_id": "1120750848404000769",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1938291282834591744",
+              "name": "Zohran Mamdani"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1938291282834591744",
+              "name": "Zohran Mamdani"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          }
+        ],
+        "conversation_id": "2120226970957172886",
+        "created_at": "2026-11-10T18:47:56.000Z",
+        "display_text_range": [
+          0,
+          273
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:47:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120226970957172886"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oFmCIQS7Kk",
+              "end": 297,
+              "expanded_url": "https://x.com/FrenchRapUS/status/2120226970957172886/photo/1",
+              "media_key": "3_2120226965529489408",
+              "start": 274,
+              "url": "https://t.co/oFmCIQS7Kk"
+            },
+            {
+              "display_url": "pic.x.com/oFmCIQS7Kk",
+              "end": 297,
+              "expanded_url": "https://x.com/FrenchRapUS/status/2120226970957172886/photo/1",
+              "media_key": "3_2120226965542010881",
+              "start": 274,
+              "url": "https://t.co/oFmCIQS7Kk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120226970957172886",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2120226965529489408"
+          },
+          {
+            "media_key": "3_2120226965542010881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🚨 C’EST TOUT SIMPLEMENT HISTORIQUE ! \n\nDepuis la nomination du maire musulman Zohran Mamdani, la ville de New-York vient d’enregistrer les 10 premiers mois les plus sûrs de toute son histoire 🤯\n\n▫️MEURTRES : -25,7 %\n▫️FUSILLADES : -10,4 %\n▫️CAMBRIOLAGES : -14,2 %\n▫️VOLS DE VOITURES : -11,2 %\n▫️VOLS AVEC VIOLENCE : -12,3 %\n▫️CRIMINALITÉ GLOBALE : -16,5 %\n▫️VICTIMES DE FUSILLADES : -13 %"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 739,
+          "impression_count": 457854,
+          "like_count": 13436,
+          "quote_count": 79,
+          "reply_count": 204,
+          "retweet_count": 2186
+        },
+        "reply_settings": "everyone",
+        "text": "🚨 C’EST TOUT SIMPLEMENT HISTORIQUE ! \n\nDepuis la nomination du maire musulman Zohran Mamdani, la ville de New-York vient d’enregistrer les 10 premiers mois les plus sûrs de toute son histoire 🤯\n\n▫️MEURTRES : -25,7 %\n▫️FUSILLADES : -10,4 %\n▫️CAMBRIOLAGES : -14,2 %\n▫️VOLS DE https://t.co/oFmCIQS7Kk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2120429847608795189",
+        "name": "アシェー",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791893828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981734825803776/5GCIFJWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4936,
+          "following_count": 2297,
+          "like_count": 45896,
+          "listed_count": 36,
+          "media_count": 2354,
+          "tweet_count": 26283
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-23T18:06:39.000Z",
+        "description": "L’actualité du RAP et POP CULTURE en temps réel 🌍 POUR UNE PROMO : DIRECT EN MESSAGE PRIVÉ 📩",
+        "id": "1120750848404000769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120362661191807024",
+        "name": "FRENCHRAPUS 🇺🇸",
+        "pinned_tweet_id": "2120270989460435372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1120750848404000769/1739300235",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081066861576282112/RBn2rS_o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522803,
+          "following_count": 999,
+          "like_count": 136191,
+          "listed_count": 391,
+          "media_count": 1925,
+          "tweet_count": 1910
+        },
+        "url": "",
+        "username": "FrenchRapUS",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

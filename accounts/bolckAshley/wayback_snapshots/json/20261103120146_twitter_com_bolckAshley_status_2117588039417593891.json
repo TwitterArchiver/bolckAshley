@@ -1,0 +1,654 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1526278121527205889",
+          "name": "2022 United States midterm elections"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "",
+          "id": "38",
+          "name": "Political Race"
+        },
+        "entity": {
+          "id": "1526278121527205889",
+          "name": "2022 United States midterm elections"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518940645343125504",
+          "name": "United States political events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1526278121527205889",
+          "name": "2022 United States midterm elections"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2117588039417593891",
+    "created_at": "2026-11-03T12:01:46.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T13:01:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117588039417593891"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "409223723",
+          "start": 3,
+          "username": "Soc_Intl"
+        },
+        {
+          "end": 80,
+          "id": "14377605",
+          "start": 67,
+          "username": "TheDemocrats"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/ijt",
+          "end": 139,
+          "start": 123,
+          "url": "https://t.co/ijt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117588039417593891",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117586867893747861",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Soc_Intl: 🇬🇧 We wish a resounding victory to the candidates of @TheDemocrats in these crucial US midterm elections. 🇺🇸 https://t.co/ijt…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1350,
+        "media_key": "3_2117586862575357952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMuCDTWkAAViOg.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1526278121527205889",
+              "name": "2022 United States midterm elections"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "id": "1526278121527205889",
+              "name": "2022 United States midterm elections"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940645343125504",
+              "name": "United States political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1526278121527205889",
+              "name": "2022 United States midterm elections"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2117588039417593891",
+        "created_at": "2026-11-03T12:01:46.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:01:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117588039417593891"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "409223723",
+              "start": 3,
+              "username": "Soc_Intl"
+            },
+            {
+              "end": 80,
+              "id": "14377605",
+              "start": 67,
+              "username": "TheDemocrats"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/ijt",
+              "end": 139,
+              "start": 123,
+              "url": "https://t.co/ijt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117588039417593891",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117586867893747861",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Soc_Intl: 🇬🇧 We wish a resounding victory to the candidates of @TheDemocrats in these crucial US midterm elections. 🇺🇸 https://t.co/ijt…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117586862575357952"
+          ]
+        },
+        "author_id": "409223723",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1526278121527205889",
+              "name": "2022 United States midterm elections"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "id": "1526278121527205889",
+              "name": "2022 United States midterm elections"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940645343125504",
+              "name": "United States political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1526278121527205889",
+              "name": "2022 United States midterm elections"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2117586867893747861",
+        "created_at": "2026-11-03T11:57:06.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T12:57:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117586867893747861"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 66,
+              "id": "14377605",
+              "start": 53,
+              "username": "TheDemocrats"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ijtXoeokRj",
+              "end": 132,
+              "expanded_url": "https://x.com/Soc_Intl/status/2117586867893747861/photo/1",
+              "media_key": "3_2117586862575357952",
+              "start": 109,
+              "url": "https://t.co/ijtXoeokRj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117586867893747861",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117586862575357952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 90,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "🇬🇧 We wish a resounding victory to the candidates of @TheDemocrats in these crucial US midterm elections. 🇺🇸 https://t.co/ijtXoeokRj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2117588039417593891",
+        "name": "アシェー",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791893828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981734825803776/5GCIFJWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4911,
+          "following_count": 2299,
+          "like_count": 45742,
+          "listed_count": 35,
+          "media_count": 2340,
+          "tweet_count": 26151
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-11-10T12:54:28.000Z",
+        "description": "The Socialist International is the worldwide organisation of social democratic, socialist and labour parties.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "socialistinternational.org",
+                "end": 23,
+                "expanded_url": "http://www.socialistinternational.org",
+                "start": 0,
+                "url": "https://t.co/ebD6AAx18t"
+              }
+            ]
+          }
+        },
+        "id": "409223723",
+        "is_identity_verified": false,
+        "location": "Worldwide",
+        "most_recent_tweet_id": "2117586887820849509",
+        "name": "Socialist International",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/409223723/1767783149",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1650156941681778688/aitqSSFN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15615,
+          "following_count": 132,
+          "like_count": 333,
+          "listed_count": 101,
+          "media_count": 490,
+          "tweet_count": 764
+        },
+        "url": "https://t.co/ebD6AAx18t",
+        "username": "Soc_Intl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-04-13T20:23:13.000Z",
+        "description": "We’re fighting for a better, fairer, and brighter future for every American.\nChair: @kenmartin73",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 84,
+                "username": "kenmartin73"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "IWillVote.com",
+                "end": 23,
+                "expanded_url": "http://IWillVote.com",
+                "start": 0,
+                "url": "https://t.co/Gg1JWJPOWB"
+              }
+            ]
+          }
+        },
+        "id": "14377605",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2117572529686483112",
+        "name": "Democrats",
+        "pinned_tweet_id": "2117572529686483112",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/14377605/1741795284",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1899853234631536640/5olRwkVt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2423254,
+          "following_count": 87,
+          "like_count": 1332,
+          "listed_count": 13842,
+          "media_count": 16089,
+          "tweet_count": 54525
+        },
+        "url": "https://t.co/Gg1JWJPOWB",
+        "username": "TheDemocrats",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108885934791856129",
+        "3_2108885934791946240"
+      ],
+      "media_source_tweet_id": [
+        "2108886087259357327",
+        "2108886087259357327"
+      ]
+    },
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1555192269799428096",
+          "name": "China politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1555192841529200640",
+          "name": "China political issues"
+        }
+      }
+    ],
+    "conversation_id": "2108933800533328204",
+    "created_at": "2026-10-10T14:52:54.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T15:52:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108933800533328204"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1300608003461308418",
+          "start": 3,
+          "username": "Kakashile1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ODuQ2h7qRQ",
+          "end": 98,
+          "expanded_url": "https://x.com/Kakashile1/status/2108886087259357327/photo/1",
+          "media_key": "3_2108885934791856129",
+          "start": 75,
+          "url": "https://t.co/ODuQ2h7qRQ"
+        },
+        {
+          "display_url": "pic.x.com/ODuQ2h7qRQ",
+          "end": 98,
+          "expanded_url": "https://x.com/Kakashile1/status/2108886087259357327/photo/1",
+          "media_key": "3_2108885934791946240",
+          "start": 75,
+          "url": "https://t.co/ODuQ2h7qRQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108933800533328204",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "3_2108885934791856129"
+      },
+      {
+        "media_key": "3_2108885934791946240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108886087259357327",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kakashile1: \"Je suis trans/LGBT, et je soutiens la Chine communiste !\" https://t.co/ODuQ2h7qRQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 902,
+        "media_key": "3_2108885934791856129",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURElZcWEAERk2t.jpg",
+        "width": 307
+      },
+      {
+        "height": 910,
+        "media_key": "3_2108885934791946240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURElZcXcAA-s3k.jpg",
+        "width": 337
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108885934791856129",
+            "3_2108885934791946240"
+          ],
+          "media_source_tweet_id": [
+            "2108886087259357327",
+            "2108886087259357327"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1555192269799428096",
+              "name": "China politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1555192841529200640",
+              "name": "China political issues"
+            }
+          }
+        ],
+        "conversation_id": "2108933800533328204",
+        "created_at": "2026-10-10T14:52:54.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:52:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108933800533328204"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1300608003461308418",
+              "start": 3,
+              "username": "Kakashile1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ODuQ2h7qRQ",
+              "end": 98,
+              "expanded_url": "https://x.com/Kakashile1/status/2108886087259357327/photo/1",
+              "media_key": "3_2108885934791856129",
+              "start": 75,
+              "url": "https://t.co/ODuQ2h7qRQ"
+            },
+            {
+              "display_url": "pic.x.com/ODuQ2h7qRQ",
+              "end": 98,
+              "expanded_url": "https://x.com/Kakashile1/status/2108886087259357327/photo/1",
+              "media_key": "3_2108885934791946240",
+              "start": 75,
+              "url": "https://t.co/ODuQ2h7qRQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108933800533328204",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2108885934791856129"
+          },
+          {
+            "media_key": "3_2108885934791946240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108886087259357327",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kakashile1: \"Je suis trans/LGBT, et je soutiens la Chine communiste !\" https://t.co/ODuQ2h7qRQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108885934791856129",
+            "3_2108885934791946240"
+          ]
+        },
+        "author_id": "1300608003461308418",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1555192269799428096",
+              "name": "China politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1555192841529200640",
+              "name": "China political issues"
+            }
+          }
+        ],
+        "conversation_id": "2108886087259357327",
+        "created_at": "2026-10-10T11:43:19.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:43:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108886087259357327"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ODuQ2h7qRQ",
+              "end": 82,
+              "expanded_url": "https://x.com/Kakashile1/status/2108886087259357327/photo/1",
+              "media_key": "3_2108885934791856129",
+              "start": 59,
+              "url": "https://t.co/ODuQ2h7qRQ"
+            },
+            {
+              "display_url": "pic.x.com/ODuQ2h7qRQ",
+              "end": 82,
+              "expanded_url": "https://x.com/Kakashile1/status/2108886087259357327/photo/1",
+              "media_key": "3_2108885934791946240",
+              "start": 59,
+              "url": "https://t.co/ODuQ2h7qRQ"
+            },
+            {
+              "display_url": "x.com/Vivi1e5/status…",
+              "end": 106,
+              "expanded_url": "https://twitter.com/Vivi1e5/status/2108855865793265748",
+              "start": 83,
+              "url": "https://t.co/UX9smi7QqF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108886087259357327",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2108885934791856129"
+          },
+          {
+            "media_key": "3_2108885934791946240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 13594,
+          "like_count": 392,
+          "quote_count": 9,
+          "reply_count": 6,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108855865793265748",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "\"Je suis trans/LGBT, et je soutiens la Chine communiste !\" https://t.co/ODuQ2h7qRQ https://t.co/UX9smi7QqF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n親友ちゃん：@yuki40582 @Usam8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 80,
+                "username": "yuki40582"
+              },
+              {
+                "end": 100,
+                "start": 91,
+                "username": "Usam8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2108933800533328204",
+        "name": "アシェー 🇹🇼",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791600090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103821100610473984/igO-lrb4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4833,
+          "following_count": 2284,
+          "like_count": 45072,
+          "listed_count": 33,
+          "media_count": 2282,
+          "tweet_count": 25630
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-01T01:35:47.000Z",
+        "description": "Inclassable.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@geekhistorik5…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@geekhistorik5079?si=nfpwo-Veh5tMixRh",
+                "start": 0,
+                "url": "https://t.co/Dm5VWWyOBo"
+              }
+            ]
+          }
+        },
+        "id": "1300608003461308418",
+        "is_identity_verified": false,
+        "location": "France ",
+        "most_recent_tweet_id": "2108931530718670852",
+        "name": "Geek d'Histoire",
+        "pinned_tweet_id": "2108604811151348199",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1300608003461308418/1784749359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105407461062586369/Bxw5gRcY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1152,
+          "following_count": 2792,
+          "like_count": 316976,
+          "listed_count": 1,
+          "media_count": 3696,
+          "tweet_count": 30941
+        },
+        "url": "https://t.co/Dm5VWWyOBo",
+        "username": "Kakashile1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

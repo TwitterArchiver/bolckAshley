@@ -1,0 +1,496 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1649365408779214848",
+    "conversation_id": "2125875263741497533",
+    "created_at": "2026-11-26T08:52:14.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T09:52:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125875263741497533"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "21100803",
+          "start": 3,
+          "username": "PES_PSE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125875263741497533",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125630470369190041",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PES_PSE: Progress is a promise. 🌹\n\n🌍At a time of war, growing inequality and a far right seeking to divide us, progressive leaders from…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 252033,
+        "height": 720,
+        "media_key": "13_2125626694933364736",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125626694933364736/img/Oo_hGus6H2iZaYQE.jpg",
+        "public_metrics": {
+          "view_count": 277
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125626694933364736/vid/avc1/480x270/8yqt993qFYMhWiBn.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125626694933364736/vid/avc1/640x360/aBXeSyaupCuem2-q.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125626694933364736/vid/avc1/1280x720/PfESrIujFZwT1Bgn.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125626694933364736/pl/Gs_s-ia0pJI6CxZt.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649365408779214848",
+        "conversation_id": "2125875263741497533",
+        "created_at": "2026-11-26T08:52:14.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:52:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125875263741497533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "21100803",
+              "start": 3,
+              "username": "PES_PSE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125875263741497533",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125630470369190041",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PES_PSE: Progress is a promise. 🌹\n\n🌍At a time of war, growing inequality and a far right seeking to divide us, progressive leaders from…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125626694933364736"
+          ]
+        },
+        "author_id": "21100803",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Prime minister (Spain)",
+              "id": "1113478076199886848",
+              "name": "Pedro Sánchez"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Prime minister (Spain)",
+              "id": "1113478076199886848",
+              "name": "Pedro Sánchez"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Prime minister (Spain)",
+              "id": "1113478076199886848",
+              "name": "Pedro Sánchez"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1516798152279425028",
+              "name": "Spain politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518658080736612352",
+              "name": "Spain political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2125630470369190041",
+        "created_at": "2026-11-25T16:39:31.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T17:34:14.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125629141139734573",
+          "2125630470369190041"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 212,
+              "id": "2016909135216844800",
+              "start": 197,
+              "username": "GPMobilisation"
+            },
+            {
+              "end": 241,
+              "id": "68740712",
+              "start": 225,
+              "username": "sanchezcastejon"
+            },
+            {
+              "end": 251,
+              "id": "50982086",
+              "start": 246,
+              "username": "PSOE"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jecNz3q3bp",
+              "end": 298,
+              "expanded_url": "https://x.com/PES_PSE/status/2125630470369190041/video/1",
+              "media_key": "13_2125626694933364736",
+              "start": 275,
+              "url": "https://t.co/jecNz3q3bp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125630470369190041",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2125626694933364736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 949,
+                "start": 931,
+                "tag": "LaFuerzaDeLaGente"
+              },
+              {
+                "end": 954,
+                "start": 950,
+                "tag": "29N"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 212,
+                "id": "2016909135216844800",
+                "start": 197,
+                "username": "GPMobilisation"
+              },
+              {
+                "end": 241,
+                "id": "68740712",
+                "start": 225,
+                "username": "sanchezcastejon"
+              },
+              {
+                "end": 251,
+                "id": "50982086",
+                "start": 246,
+                "username": "PSOE"
+              },
+              {
+                "end": 969,
+                "id": "1804660997585833984",
+                "start": 955,
+                "username": "PA_Solidarity"
+              }
+            ]
+          },
+          "text": "Progress is a promise. 🌹\n\n🌍At a time of war, growing inequality and a far right seeking to divide us, progressive leaders from around the world are coming together. Ahead of Spain’s elections, the @GPMobilisation stands with @sanchezcastejon and @PSOE.\nOnly progressives can guarantee equality, solidarity, peace, and freedom. \n\nPedro Sánchez hasn't just talked about these values. He has put them into action.\n✅ He has stood up for peace.\n✅ He has defended international law.\n✅ He has fought for workers' rights and equality.\n✅ He has empowered women.\n✅ He has pushed back against the far right’s hate and division.\n\n🌹As Pedro Sánchez said, “Progress is not a guarantee. Progress is a promise.”\nIt’s a promise we make to our children. To keep moving forward and do the work it takes to build a fairer, more peaceful world.\n\n✊This is the moment to stand together. This is the moment to stand with Pedro Sánchez. \nAdelante, Pedro.\n\n#LaFuerzaDeLaGente #29N @PA_Solidarity"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 607,
+          "like_count": 33,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "Progress is a promise. 🌹\n\n🌍At a time of war, growing inequality and a far right seeking to divide us, progressive leaders from around the world are coming together. Ahead of Spain’s elections, the @GPMobilisation stands with @sanchezcastejon and @PSOE.\nOnly progressives can https://t.co/jecNz3q3bp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2125875263741497533",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791893828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981734825803776/5GCIFJWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4941,
+          "following_count": 2290,
+          "like_count": 46282,
+          "listed_count": 36,
+          "media_count": 2390,
+          "tweet_count": 26569
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-02-17T16:06:57.000Z",
+        "description": "Party of European Socialists. Social democrats. Feminists. Pro-European. Ecologists. Pro-Science. We represent you.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pes.eu",
+                "end": 23,
+                "expanded_url": "http://pes.eu",
+                "start": 0,
+                "url": "https://t.co/W9LaJ7jSRQ"
+              }
+            ]
+          }
+        },
+        "id": "21100803",
+        "is_identity_verified": false,
+        "location": "Europe",
+        "most_recent_tweet_id": "2125872332606501350",
+        "name": "PES 🌹🇪🇺",
+        "pinned_tweet_id": "2114361532008038548",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/21100803/1762352699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125857604609974272/6OrowqSz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80832,
+          "following_count": 5248,
+          "like_count": 9023,
+          "listed_count": 1026,
+          "media_count": 9262,
+          "tweet_count": 52830
+        },
+        "url": "https://t.co/W9LaJ7jSRQ",
+        "username": "PES_PSE",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

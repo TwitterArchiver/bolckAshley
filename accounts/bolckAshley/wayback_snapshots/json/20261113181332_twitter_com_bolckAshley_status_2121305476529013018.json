@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121305457793073152",
+        "3_2121305467586830336"
+      ]
+    },
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1516798152279425028",
+          "name": "Spain politics"
+        }
+      }
+    ],
+    "conversation_id": "2121305476529013018",
+    "created_at": "2026-11-13T18:13:32.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T19:13:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121305476529013018"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/VhSMipj3t1",
+          "end": 46,
+          "expanded_url": "https://x.com/bolckAshley/status/2121305476529013018/photo/1",
+          "media_key": "3_2121305457793073152",
+          "start": 23,
+          "url": "https://t.co/VhSMipj3t1"
+        },
+        {
+          "display_url": "pic.x.com/VhSMipj3t1",
+          "end": 46,
+          "expanded_url": "https://x.com/bolckAshley/status/2121305476529013018/photo/2",
+          "media_key": "3_2121305467586830336",
+          "start": 23,
+          "url": "https://t.co/VhSMipj3t1"
+        },
+        {
+          "display_url": "x.com/bolckAshley/st…",
+          "end": 70,
+          "expanded_url": "https://twitter.com/bolckAshley/status/2121184877504811009",
+          "start": 47,
+          "url": "https://t.co/E0vUksUvfx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121305476529013018",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121305457793073152"
+      },
+      {
+        "media_key": "3_2121305467586830336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121184877504811009",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "瑞典社民工黨(SAP)跟挪威工黨(Ap)娘化 https://t.co/VhSMipj3t1 https://t.co/E0vUksUvfx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1333,
+        "media_key": "3_2121305457793073152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBkEx_agAAp1X-.jpg",
+        "width": 1180
+      },
+      {
+        "height": 1333,
+        "media_key": "3_2121305467586830336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBkFWebYAArp5C.jpg",
+        "width": 1180
+      },
+      {
+        "height": 1333,
+        "media_key": "3_2121184853840605184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_2YtQbsAABo-G.jpg",
+        "width": 1180
+      },
+      {
+        "height": 1333,
+        "media_key": "3_2121184866427600896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_2ZcJaAAArxQW.jpg",
+        "width": 1180
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121305457793073152",
+            "3_2121305467586830336"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1516798152279425028",
+              "name": "Spain politics"
+            }
+          }
+        ],
+        "conversation_id": "2121305476529013018",
+        "created_at": "2026-11-13T18:13:32.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T19:13:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121305476529013018"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VhSMipj3t1",
+              "end": 46,
+              "expanded_url": "https://x.com/bolckAshley/status/2121305476529013018/photo/1",
+              "media_key": "3_2121305457793073152",
+              "start": 23,
+              "url": "https://t.co/VhSMipj3t1"
+            },
+            {
+              "display_url": "pic.x.com/VhSMipj3t1",
+              "end": 46,
+              "expanded_url": "https://x.com/bolckAshley/status/2121305476529013018/photo/2",
+              "media_key": "3_2121305467586830336",
+              "start": 23,
+              "url": "https://t.co/VhSMipj3t1"
+            },
+            {
+              "display_url": "x.com/bolckAshley/st…",
+              "end": 70,
+              "expanded_url": "https://twitter.com/bolckAshley/status/2121184877504811009",
+              "start": 47,
+              "url": "https://t.co/E0vUksUvfx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121305476529013018",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121305457793073152"
+          },
+          {
+            "media_key": "3_2121305467586830336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121184877504811009",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "瑞典社民工黨(SAP)跟挪威工黨(Ap)娘化 https://t.co/VhSMipj3t1 https://t.co/E0vUksUvfx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121184853840605184",
+            "3_2121184866427600896"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1516798152279425028",
+              "name": "Spain politics"
+            }
+          }
+        ],
+        "conversation_id": "2121184877504811009",
+        "created_at": "2026-11-13T10:14:19.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:14:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121184877504811009"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/d5x2vT09Kb",
+              "end": 48,
+              "expanded_url": "https://x.com/bolckAshley/status/2121184877504811009/photo/1",
+              "media_key": "3_2121184853840605184",
+              "start": 25,
+              "url": "https://t.co/d5x2vT09Kb"
+            },
+            {
+              "display_url": "pic.x.com/d5x2vT09Kb",
+              "end": 48,
+              "expanded_url": "https://x.com/bolckAshley/status/2121184877504811009/photo/2",
+              "media_key": "3_2121184866427600896",
+              "start": 25,
+              "url": "https://t.co/d5x2vT09Kb"
+            },
+            {
+              "display_url": "x.com/bolckAshley/st…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/bolckAshley/status/2121118563218166123",
+              "start": 49,
+              "url": "https://t.co/lCKKeadKBf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121184877504811009",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121184853840605184"
+          },
+          {
+            "media_key": "3_2121184866427600896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 303,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121118563218166123",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "西班牙工社黨(PSOE)與進步荷蘭(PRO)娘化 https://t.co/d5x2vT09Kb https://t.co/lCKKeadKBf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2121305476529013018",
+        "name": "アシェー",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791893828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981734825803776/5GCIFJWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4942,
+          "following_count": 2299,
+          "like_count": 45988,
+          "listed_count": 37,
+          "media_count": 2362,
+          "tweet_count": 26341
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
