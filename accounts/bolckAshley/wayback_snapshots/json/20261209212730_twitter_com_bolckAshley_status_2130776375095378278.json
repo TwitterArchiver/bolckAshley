@@ -1,0 +1,576 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130711630694453249"
+      ],
+      "media_source_tweet_id": [
+        "2130711694376600037"
+      ]
+    },
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1117816802703106048",
+          "name": "Raphael Glucksmann"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "id": "1117816802703106048",
+          "name": "Raphael Glucksmann"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1117816802703106048",
+          "name": "Raphael Glucksmann"
+        }
+      }
+    ],
+    "conversation_id": "2130776375095378278",
+    "created_at": "2026-12-09T21:27:30.000Z",
+    "display_text_range": [
+      0,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T22:27:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130776375095378278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2062087971302440960",
+          "start": 3,
+          "username": "Leonblumfal3vb"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/q91hUpuS12",
+          "end": 99,
+          "expanded_url": "https://x.com/Leonblumfal3vb/status/2130711694376600037/video/1",
+          "media_key": "13_2130711630694453249",
+          "start": 76,
+          "url": "https://t.co/q91hUpuS12"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130776375095378278",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "13_2130711630694453249"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 27
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130711694376600037",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Leonblumfal3vb: Raphaël Glucksmann débarque à Toulouse le 31 janvier. 😎 https://t.co/q91hUpuS12"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 31033,
+        "height": 1280,
+        "media_key": "13_2130711630694453249",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130711630694453249/img/_nTibvqCD9Rv-P42.jpg",
+        "public_metrics": {
+          "view_count": 2294
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130711630694453249/vid/avc1/320x568/b2X2kGEA2cMB5GUE.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130711630694453249/vid/avc1/480x852/S8hZ-Z91eULzPcRc.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130711630694453249/vid/avc1/720x1280/gLZAQxsD5hKB7Uoi.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130711630694453249/pl/CzuJhvJT9CDuRLiW.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130711630694453249"
+          ],
+          "media_source_tweet_id": [
+            "2130711694376600037"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          }
+        ],
+        "conversation_id": "2130776375095378278",
+        "created_at": "2026-12-09T21:27:30.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T22:27:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130776375095378278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2062087971302440960",
+              "start": 3,
+              "username": "Leonblumfal3vb"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/q91hUpuS12",
+              "end": 99,
+              "expanded_url": "https://x.com/Leonblumfal3vb/status/2130711694376600037/video/1",
+              "media_key": "13_2130711630694453249",
+              "start": 76,
+              "url": "https://t.co/q91hUpuS12"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130776375095378278",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2130711630694453249"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 27
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130711694376600037",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Leonblumfal3vb: Raphaël Glucksmann débarque à Toulouse le 31 janvier. 😎 https://t.co/q91hUpuS12"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130711630694453249"
+          ]
+        },
+        "author_id": "2062087971302440960",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          }
+        ],
+        "conversation_id": "2130711694376600037",
+        "created_at": "2026-12-09T17:10:29.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T18:10:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130711694376600037"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/q91hUpuS12",
+              "end": 79,
+              "expanded_url": "https://x.com/Leonblumfal3vb/status/2130711694376600037/video/1",
+              "media_key": "13_2130711630694453249",
+              "start": 56,
+              "url": "https://t.co/q91hUpuS12"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130711694376600037",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2130711630694453249"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 5057,
+          "like_count": 76,
+          "quote_count": 6,
+          "reply_count": 17,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "Raphaël Glucksmann débarque à Toulouse le 31 janvier. 😎 https://t.co/q91hUpuS12"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley @quasarne",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              },
+              {
+                "end": 160,
+                "start": 151,
+                "username": "quasarne"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spd.de",
+                "end": 23,
+                "expanded_url": "https://www.spd.de",
+                "start": 0,
+                "url": "https://t.co/oEVE8MFkHI"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2130776375095378278",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1796673974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129827080707940352/1XoKbH7l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4970,
+          "following_count": 2299,
+          "like_count": 46630,
+          "listed_count": 35,
+          "media_count": 2427,
+          "tweet_count": 26836
+        },
+        "url": "https://t.co/oEVE8MFkHI",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T08:26:34.000Z",
+        "description": "\"L'homme libre est celui qui n'a pas peur d'aller jusqu'au bout de sa pensée.\"\nLéon Blum",
+        "id": "2062087971302440960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130776270103310507",
+        "name": "Leonblumfan",
+        "pinned_tweet_id": "2130604439987773746",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062088974001135616/7MrETzIg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 241,
+          "like_count": 4238,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 1488
+        },
+        "url": "",
+        "username": "Leonblumfal3vb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

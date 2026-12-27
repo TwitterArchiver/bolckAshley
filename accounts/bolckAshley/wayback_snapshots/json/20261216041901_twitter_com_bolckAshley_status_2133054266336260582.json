@@ -1,0 +1,655 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1117816802703106048",
+          "name": "Raphael Glucksmann"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1466058925661245445",
+          "name": "Jean-Luc Mélenchon"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "id": "1117816802703106048",
+          "name": "Raphael Glucksmann"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "id": "1466058925661245445",
+          "name": "Jean-Luc Mélenchon"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1117816802703106048",
+          "name": "Raphael Glucksmann"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1466058925661245445",
+          "name": "Jean-Luc Mélenchon"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1483822657963397121",
+          "name": "France politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "French #QAG",
+          "id": "915329693569630208",
+          "name": "French #QAG"
+        }
+      }
+    ],
+    "conversation_id": "2133054266336260582",
+    "created_at": "2026-12-16T04:19:01.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T05:19:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133054266336260582"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2967623435",
+          "start": 3,
+          "username": "rglucks1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133054266336260582",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 398
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132857777735278716",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rglucks1: C’est une constante. En 2017, Jean-Luc Mélenchon s’indignait de découvrir le drapeau européen à l’Assemblée Nationale. Là, le…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1483822657963397121",
+              "name": "France politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "French #QAG",
+              "id": "915329693569630208",
+              "name": "French #QAG"
+            }
+          }
+        ],
+        "conversation_id": "2133054266336260582",
+        "created_at": "2026-12-16T04:19:01.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T05:19:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133054266336260582"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2967623435",
+              "start": 3,
+              "username": "rglucks1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133054266336260582",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 398
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132857777735278716",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rglucks1: C’est une constante. En 2017, Jean-Luc Mélenchon s’indignait de découvrir le drapeau européen à l’Assemblée Nationale. Là, le…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2967623435",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1483822657963397121",
+              "name": "France politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "French #QAG",
+              "id": "915329693569630208",
+              "name": "French #QAG"
+            }
+          }
+        ],
+        "conversation_id": "2132857777735278716",
+        "created_at": "2026-12-15T15:18:15.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T16:18:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132857777735278716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 263,
+              "id": "17710206",
+              "start": 258,
+              "username": "EELV"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/lucbroussy/sta…",
+              "end": 302,
+              "expanded_url": "https://twitter.com/lucbroussy/status/2132801169730720027",
+              "start": 279,
+              "url": "https://t.co/vgHh7muZR8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132857777735278716",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 263,
+                "id": "17710206",
+                "start": 258,
+                "username": "EELV"
+              }
+            ]
+          },
+          "text": "C’est une constante. En 2017, Jean-Luc Mélenchon s’indignait de découvrir le drapeau européen à l’Assemblée Nationale. Là, les insoumis le font enlever, comme le RN, de leurs conférences de presse.\n\nLe seul parti qui avait osé mettre l’Europe dans son nom - @EELV - et porter un projet ouvertement fédéraliste s’est donc vendu à un europhobe pour des circonscriptions.\n\nEt après on s’étonne que les citoyens ne croient plus dans la sincérité de leurs dirigeants et méprisent la politique… \n\nFace aux Empires autoritaires et aux forces nationalistes, nous assumerons le projet européen. Jusqu’au bout. Sans faiblir, ni mentir."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 106238,
+          "like_count": 1628,
+          "quote_count": 82,
+          "reply_count": 377,
+          "retweet_count": 398
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132801169730720027",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "C’est une constante. En 2017, Jean-Luc Mélenchon s’indignait de découvrir le drapeau européen à l’Assemblée Nationale. Là, les insoumis le font enlever, comme le RN, de leurs conférences de presse.\n\nLe seul parti qui avait osé mettre l’Europe dans son nom - @EELV - et porter un https://t.co/vgHh7muZR8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley @quasarne",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              },
+              {
+                "end": 160,
+                "start": 151,
+                "username": "quasarne"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spd.de",
+                "end": 23,
+                "expanded_url": "https://www.spd.de",
+                "start": 0,
+                "url": "https://t.co/oEVE8MFkHI"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2133054266336260582",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1797274956",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129827080707940352/1XoKbH7l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5150,
+          "following_count": 2334,
+          "like_count": 46984,
+          "listed_count": 35,
+          "media_count": 2451,
+          "tweet_count": 27053
+        },
+        "url": "https://t.co/oEVE8MFkHI",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-01-08T11:23:37.000Z",
+        "description": "Candidat à l’élection présidentielle. Député européen @placepublique_, citoyen, essayiste. « Là où croît le péril, croît aussi ce qui sauve » (Hölderlin).",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 54,
+                "username": "placepublique_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "glucks2027.fr",
+                "end": 23,
+                "expanded_url": "http://glucks2027.fr",
+                "start": 0,
+                "url": "https://t.co/JtVnKyWz9Q"
+              }
+            ]
+          }
+        },
+        "id": "2967623435",
+        "is_identity_verified": false,
+        "location": "Paris",
+        "most_recent_tweet_id": "2132953227633033674",
+        "name": "Raphael Glucksmann",
+        "pinned_tweet_id": "2129637831358419442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2967623435/1796558926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1313398786740322304/HJgXghbh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315906,
+          "following_count": 1119,
+          "like_count": 3967,
+          "listed_count": 1356,
+          "media_count": 1550,
+          "tweet_count": 9097
+        },
+        "url": "https://t.co/JtVnKyWz9Q",
+        "username": "rglucks1",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

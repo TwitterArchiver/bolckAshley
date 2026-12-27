@@ -1,0 +1,522 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128840837333487616"
+      ],
+      "media_source_tweet_id": [
+        "2128840982385119306"
+      ]
+    },
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Anime/Game ",
+          "id": "1138508942156345344",
+          "name": "Anime & game music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      }
+    ],
+    "conversation_id": "2128864375222182207",
+    "created_at": "2026-12-04T14:49:54.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T15:49:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128864375222182207"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2082181614822735872",
+          "start": 3,
+          "username": "Hashi_988"
+        },
+        {
+          "end": 93,
+          "id": "1964331185590718464",
+          "start": 80,
+          "username": "breakcoreWTF"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EwGjzUuDJb",
+          "end": 136,
+          "expanded_url": "https://x.com/Hashi_988/status/2128840982385119306/photo/1",
+          "media_key": "3_2128840837333487616",
+          "start": 113,
+          "url": "https://t.co/EwGjzUuDJb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128864375222182207",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128840837333487616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128840982385119306",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Hashi_988: 你好我是筷子(:3っ )っ\n雜多丨OD丨Vocaloid丨maimai丨🏳️‍🌈friendly丨精神状态良好\n大号1.7kfo @Breakcorewtf 已坠机\np4是本体。求转想和同类互关 https://t.co/EwGjzUuDJb"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [breakcoreWTF].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "breakcoreWTF",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "breakcoreWTF"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2128840837333487616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYspdmSbkAAGorw.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2128840897832108032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsphHqbQAA2f2G.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2557,
+        "media_key": "3_2128840925556436992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYspiu8a8AA1ZGh.jpg",
+        "width": 2557
+      },
+      {
+        "height": 493,
+        "media_key": "3_2128840968476749824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsplO1a8AA3Avv.jpg",
+        "width": 589
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128840837333487616"
+          ],
+          "media_source_tweet_id": [
+            "2128840982385119306"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Anime/Game ",
+              "id": "1138508942156345344",
+              "name": "Anime & game music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2128864375222182207",
+        "created_at": "2026-12-04T14:49:54.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T15:49:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128864375222182207"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2082181614822735872",
+              "start": 3,
+              "username": "Hashi_988"
+            },
+            {
+              "end": 93,
+              "id": "1964331185590718464",
+              "start": 80,
+              "username": "breakcoreWTF"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EwGjzUuDJb",
+              "end": 136,
+              "expanded_url": "https://x.com/Hashi_988/status/2128840982385119306/photo/1",
+              "media_key": "3_2128840837333487616",
+              "start": 113,
+              "url": "https://t.co/EwGjzUuDJb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128864375222182207",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128840837333487616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128840982385119306",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Hashi_988: 你好我是筷子(:3っ )っ\n雜多丨OD丨Vocaloid丨maimai丨🏳️‍🌈friendly丨精神状态良好\n大号1.7kfo @Breakcorewtf 已坠机\np4是本体。求转想和同类互关 https://t.co/EwGjzUuDJb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128840837333487616",
+            "3_2128840897832108032",
+            "3_2128840925556436992",
+            "3_2128840968476749824"
+          ]
+        },
+        "author_id": "2082181614822735872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Anime/Game ",
+              "id": "1138508942156345344",
+              "name": "Anime & game music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2128840982385119306",
+        "created_at": "2026-12-04T13:16:56.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T14:16:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128840982385119306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 78,
+              "id": "1964331185590718464",
+              "start": 65,
+              "username": "breakcoreWTF"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EwGjzUuDJb",
+              "end": 121,
+              "expanded_url": "https://x.com/Hashi_988/status/2128840982385119306/photo/1",
+              "media_key": "3_2128840837333487616",
+              "start": 98,
+              "url": "https://t.co/EwGjzUuDJb"
+            },
+            {
+              "display_url": "pic.x.com/EwGjzUuDJb",
+              "end": 121,
+              "expanded_url": "https://x.com/Hashi_988/status/2128840982385119306/photo/2",
+              "media_key": "3_2128840897832108032",
+              "start": 98,
+              "url": "https://t.co/EwGjzUuDJb"
+            },
+            {
+              "display_url": "pic.x.com/EwGjzUuDJb",
+              "end": 121,
+              "expanded_url": "https://x.com/Hashi_988/status/2128840982385119306/photo/3",
+              "media_key": "3_2128840925556436992",
+              "start": 98,
+              "url": "https://t.co/EwGjzUuDJb"
+            },
+            {
+              "display_url": "pic.x.com/EwGjzUuDJb",
+              "end": 121,
+              "expanded_url": "https://x.com/Hashi_988/status/2128840982385119306/photo/4",
+              "media_key": "3_2128840968476749824",
+              "start": 98,
+              "url": "https://t.co/EwGjzUuDJb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128840982385119306",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128840837333487616"
+          },
+          {
+            "media_key": "3_2128840897832108032"
+          },
+          {
+            "media_key": "3_2128840925556436992"
+          },
+          {
+            "media_key": "3_2128840968476749824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 272,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "你好我是筷子(:3っ )っ\n雜多丨OD丨Vocaloid丨maimai丨🏳️‍🌈friendly丨精神状态良好\n大号1.7kfo @Breakcorewtf 已坠机\np4是本体。求转想和同类互关 https://t.co/EwGjzUuDJb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2128864375222182207",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791893828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981734825803776/5GCIFJWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4959,
+          "following_count": 2295,
+          "like_count": 46494,
+          "listed_count": 35,
+          "media_count": 2416,
+          "tweet_count": 26725
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T19:11:27.000Z",
+        "description": "any pronouns",
+        "id": "2082181614822735872",
+        "is_identity_verified": false,
+        "location": "(:3っ )っ",
+        "most_recent_tweet_id": "2128842290840088943",
+        "name": "箸#二世",
+        "pinned_tweet_id": "2123481707718606972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082181614822735872/1788643934",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116948579411808256/XrPlIqki_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 414,
+          "following_count": 249,
+          "like_count": 14050,
+          "listed_count": 1,
+          "media_count": 170,
+          "tweet_count": 2924
+        },
+        "url": "",
+        "username": "Hashi_988",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

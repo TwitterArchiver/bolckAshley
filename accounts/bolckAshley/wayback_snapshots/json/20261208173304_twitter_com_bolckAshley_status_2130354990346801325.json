@@ -1,0 +1,600 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130321719563051008"
+      ],
+      "media_source_tweet_id": [
+        "2130324996019175502"
+      ]
+    },
+    "author_id": "1649365408779214848",
+    "conversation_id": "2130354990346801325",
+    "created_at": "2026-12-08T17:33:04.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T18:33:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130354990346801325"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1423574479779733504",
+          "start": 3,
+          "username": "laborpowercn"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fiHrzXW5Kg",
+          "end": 58,
+          "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/1",
+          "media_key": "3_2130321719563051008",
+          "start": 35,
+          "url": "https://t.co/fiHrzXW5Kg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130354990346801325",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130321719563051008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130324996019175502",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @laborpowercn: 江湖再会，工劳小报即日起停止更新 https://t.co/fiHrzXW5Kg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1350,
+        "media_key": "3_2130321719563051008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsUSfa4AAte5S.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2130321730506010625",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsU7QbMAEdQOp.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2130321741197258752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsVjFasAAY0Hm.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2130321751137738752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsWIHaYAA2MRn.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2130321761111846912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsWtRbMAAOMBP.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2130321772079919104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsXWIasAAh73Q.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2130321781684912128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsX56bQAAS4nt.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2130321793449943040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsYlvbYAA7oP0.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2130321802790653952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsZIibUAAGp2S.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2130321813276426240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsZvmbgAA8UWs.jpg",
+        "width": 2000
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2130321828166180864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsanEbIAAAVkS.jpg",
+        "width": 2000
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2130321840715538433",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsbV0bIAE_qvX.jpg",
+        "width": 2000
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2130321881488302080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBsdttaIAAzYGS.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130321719563051008"
+          ],
+          "media_source_tweet_id": [
+            "2130324996019175502"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "conversation_id": "2130354990346801325",
+        "created_at": "2026-12-08T17:33:04.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T18:33:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130354990346801325"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1423574479779733504",
+              "start": 3,
+              "username": "laborpowercn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 58,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/1",
+              "media_key": "3_2130321719563051008",
+              "start": 35,
+              "url": "https://t.co/fiHrzXW5Kg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130354990346801325",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130321719563051008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130324996019175502",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @laborpowercn: 江湖再会，工劳小报即日起停止更新 https://t.co/fiHrzXW5Kg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130321719563051008",
+            "3_2130321730506010625",
+            "3_2130321741197258752",
+            "3_2130321751137738752",
+            "3_2130321761111846912",
+            "3_2130321772079919104",
+            "3_2130321781684912128",
+            "3_2130321793449943040",
+            "3_2130321802790653952",
+            "3_2130321813276426240",
+            "3_2130321828166180864",
+            "3_2130321840715538433",
+            "3_2130321881488302080"
+          ]
+        },
+        "author_id": "1423574479779733504",
+        "conversation_id": "2130324996019175502",
+        "created_at": "2026-12-08T15:33:53.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T16:33:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130324996019175502"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/1",
+              "media_key": "3_2130321719563051008",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/2",
+              "media_key": "3_2130321730506010625",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/3",
+              "media_key": "3_2130321741197258752",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/4",
+              "media_key": "3_2130321751137738752",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/5",
+              "media_key": "3_2130321761111846912",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/6",
+              "media_key": "3_2130321772079919104",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/7",
+              "media_key": "3_2130321781684912128",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/8",
+              "media_key": "3_2130321793449943040",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/9",
+              "media_key": "3_2130321802790653952",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/10",
+              "media_key": "3_2130321813276426240",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/11",
+              "media_key": "3_2130321828166180864",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/12",
+              "media_key": "3_2130321840715538433",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            },
+            {
+              "display_url": "pic.x.com/fiHrzXW5Kg",
+              "end": 40,
+              "expanded_url": "https://x.com/laborpowercn/status/2130324996019175502/photo/13",
+              "media_key": "3_2130321881488302080",
+              "start": 17,
+              "url": "https://t.co/fiHrzXW5Kg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130324996019175502",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130321719563051008"
+          },
+          {
+            "media_key": "3_2130321730506010625"
+          },
+          {
+            "media_key": "3_2130321741197258752"
+          },
+          {
+            "media_key": "3_2130321751137738752"
+          },
+          {
+            "media_key": "3_2130321761111846912"
+          },
+          {
+            "media_key": "3_2130321772079919104"
+          },
+          {
+            "media_key": "3_2130321781684912128"
+          },
+          {
+            "media_key": "3_2130321793449943040"
+          },
+          {
+            "media_key": "3_2130321802790653952"
+          },
+          {
+            "media_key": "3_2130321813276426240"
+          },
+          {
+            "media_key": "3_2130321828166180864"
+          },
+          {
+            "media_key": "3_2130321840715538433"
+          },
+          {
+            "media_key": "3_2130321881488302080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 2774,
+          "like_count": 92,
+          "quote_count": 6,
+          "reply_count": 11,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "江湖再会，工劳小报即日起停止更新 https://t.co/fiHrzXW5Kg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2130354990346801325",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1796673974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129827080707940352/1XoKbH7l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4966,
+          "following_count": 2289,
+          "like_count": 46587,
+          "listed_count": 35,
+          "media_count": 2425,
+          "tweet_count": 26798
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-06T09:19:54.000Z",
+        "description": "我们发布最新中国工人、劳动权益相关的新闻/社交媒体资讯。欢迎自助提交和备份你认为有价值的工人资讯。\n电子报：https://t.co/GNRhHG78La \n搜索引擎：https://t.co/KnlQtqDTXA \nTG: https://t.co/nx6mFRyRdQ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "feed.laborinfocn2.com",
+                "end": 77,
+                "expanded_url": "http://feed.laborinfocn2.com",
+                "start": 54,
+                "url": "https://t.co/GNRhHG78La"
+              },
+              {
+                "display_url": "search.laborinfocn2.com",
+                "end": 107,
+                "expanded_url": "http://search.laborinfocn2.com",
+                "start": 84,
+                "url": "https://t.co/KnlQtqDTXA"
+              },
+              {
+                "display_url": "t.me/laborpower",
+                "end": 136,
+                "expanded_url": "https://t.me/laborpower",
+                "start": 113,
+                "url": "https://t.co/nx6mFRyRdQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "laborinfocn2.com",
+                "end": 23,
+                "expanded_url": "https://laborinfocn2.com",
+                "start": 0,
+                "url": "https://t.co/anqMlmqhxb"
+              }
+            ]
+          }
+        },
+        "id": "1423574479779733504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130324996019175502",
+        "name": "工劳快讯：关注当代打工人",
+        "pinned_tweet_id": "2130324996019175502",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1423574479779733504/1688471116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1676193037461114880/TTMga3Xa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7817,
+          "following_count": 219,
+          "like_count": 188,
+          "listed_count": 51,
+          "media_count": 268,
+          "tweet_count": 12171
+        },
+        "url": "https://t.co/anqMlmqhxb",
+        "username": "laborpowercn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

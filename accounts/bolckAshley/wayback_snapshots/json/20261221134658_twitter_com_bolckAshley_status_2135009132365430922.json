@@ -1,0 +1,582 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2135009124769480704"
+      ]
+    },
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1466058925661245445",
+          "name": "Jean-Luc Mélenchon"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "id": "1466058925661245445",
+          "name": "Jean-Luc Mélenchon"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1466058925661245445",
+          "name": "Jean-Luc Mélenchon"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1483822657963397121",
+          "name": "France politics"
+        }
+      }
+    ],
+    "conversation_id": "2135009132365430922",
+    "created_at": "2026-12-21T13:46:58.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T14:46:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2135009132365430922"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/9w9uWPlrwo",
+          "end": 137,
+          "expanded_url": "https://x.com/bolckAshley/status/2135009132365430922/photo/1",
+          "media_key": "3_2135009124769480704",
+          "start": 114,
+          "url": "https://t.co/9w9uWPlrwo"
+        },
+        {
+          "display_url": "x.com/Nassreddin2002…",
+          "end": 161,
+          "expanded_url": "https://twitter.com/Nassreddin2002/status/2134758591148228801",
+          "start": 138,
+          "url": "https://t.co/XnPMbt9iAy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135009132365430922",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2135009124769480704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134758591148228801",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "因為梅郎雄太蠢了，他的支持者更是😁\n而且，二者作為左翼內部的兩位競爭對手，不互相攻擊才奇怪——尤其是考慮到梅郎雄的「左翼團結」就是粗暴的要求別的左翼必須支持他——這很難理解嗎？\n梅郎雄之於法國左翼就如同宋楚瑜之於台灣的泛藍陣營 https://t.co/9w9uWPlrwo https://t.co/XnPMbt9iAy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 443,
+        "media_key": "3_2135009124769480704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaETfLoaQAAueuo.jpg",
+        "width": 563
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135009124769480704"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1483822657963397121",
+              "name": "France politics"
+            }
+          }
+        ],
+        "conversation_id": "2135009132365430922",
+        "created_at": "2026-12-21T13:46:58.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T14:46:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135009132365430922"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9w9uWPlrwo",
+              "end": 137,
+              "expanded_url": "https://x.com/bolckAshley/status/2135009132365430922/photo/1",
+              "media_key": "3_2135009124769480704",
+              "start": 114,
+              "url": "https://t.co/9w9uWPlrwo"
+            },
+            {
+              "display_url": "x.com/Nassreddin2002…",
+              "end": 161,
+              "expanded_url": "https://twitter.com/Nassreddin2002/status/2134758591148228801",
+              "start": 138,
+              "url": "https://t.co/XnPMbt9iAy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135009132365430922",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2135009124769480704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134758591148228801",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "因為梅郎雄太蠢了，他的支持者更是😁\n而且，二者作為左翼內部的兩位競爭對手，不互相攻擊才奇怪——尤其是考慮到梅郎雄的「左翼團結」就是粗暴的要求別的左翼必須支持他——這很難理解嗎？\n梅郎雄之於法國左翼就如同宋楚瑜之於台灣的泛藍陣營 https://t.co/9w9uWPlrwo https://t.co/XnPMbt9iAy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "970732763325390848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1117816802703106048",
+              "name": "Raphael Glucksmann"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1483822657963397121",
+              "name": "France politics"
+            }
+          }
+        ],
+        "conversation_id": "2134758591148228801",
+        "created_at": "2026-12-20T21:11:24.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T22:11:03.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134758500500685194",
+          "2134758591148228801"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/leonblumfal3vb…",
+              "end": 150,
+              "expanded_url": "https://twitter.com/leonblumfal3vb/status/2134737132165968113",
+              "start": 127,
+              "url": "https://t.co/avtNZB8Rl0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134758591148228801",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 28823,
+          "like_count": 2743,
+          "quote_count": 6,
+          "reply_count": 29,
+          "retweet_count": 110
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134737132165968113",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Notice how Glucksmann-fans are most occupied with wanting to defeat/attack Mélenchon rather than defeating/attacking the right https://t.co/avtNZB8Rl0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley @quasarne",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              },
+              {
+                "end": 160,
+                "start": 151,
+                "username": "quasarne"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spd.de",
+                "end": 23,
+                "expanded_url": "https://www.spd.de",
+                "start": 0,
+                "url": "https://t.co/oEVE8MFkHI"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2135009132365430922",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1797846526",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129827080707940352/1XoKbH7l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5173,
+          "following_count": 2352,
+          "like_count": 47241,
+          "listed_count": 37,
+          "media_count": 2476,
+          "tweet_count": 27269
+        },
+        "url": "https://t.co/oEVE8MFkHI",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-05T18:48:20.000Z",
+        "description": "Local councillor for PRO Hilversum🌹 | Proud Dutch-Moroccan Muslim | ⵣ | 🎓Political scientist & Arabist | Political analyst @EuropeElects for 🇳🇱🇸🇪🇧🇪",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 123,
+                "username": "EuropeElects"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nassreddintaibi.substack.com",
+                "end": 23,
+                "expanded_url": "https://nassreddintaibi.substack.com",
+                "start": 0,
+                "url": "https://t.co/CQGAlrKX8o"
+              }
+            ]
+          }
+        },
+        "id": "970732763325390848",
+        "is_identity_verified": false,
+        "location": "📍NL🇳🇱|MA🇲🇦|SE🇸🇪",
+        "most_recent_tweet_id": "2134967684987068549",
+        "name": "Nassreddin 🍉 نصر الدين",
+        "pinned_tweet_id": "2087951168194425292",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/970732763325390848/1723221079",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034902055182356480/YO1A3T1i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24509,
+          "following_count": 990,
+          "like_count": 91741,
+          "listed_count": 266,
+          "media_count": 12176,
+          "tweet_count": 87611
+        },
+        "url": "https://t.co/CQGAlrKX8o",
+        "username": "Nassreddin2002",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

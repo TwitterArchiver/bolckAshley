@@ -1,0 +1,463 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132452348576534529"
+      ],
+      "media_source_tweet_id": [
+        "2132452377810911735"
+      ]
+    },
+    "author_id": "1649365408779214848",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2132488455158730951",
+    "created_at": "2026-12-14T14:50:42.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T15:50:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132488455158730951"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "746958386080550914",
+          "start": 3,
+          "username": "Marinahls6767"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hzuZF7g09u",
+          "end": 122,
+          "expanded_url": "https://x.com/Marinahls6767/status/2132452377810911735/photo/1",
+          "media_key": "3_2132452348576534529",
+          "start": 99,
+          "url": "https://t.co/hzuZF7g09u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132488455158730951",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132452348576534529"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132452377810911735",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Marinahls6767: 求筹钱求救助❗猫咪这集可能真神经痛❗好好的的猫咪突然瘸腿走路一瘸一拐去拍x光片和一周的止痛药真的已经花光我所有的钱，下周的药钱和欠的尾款快要把我逼死了。救救我 https://t.co/hzuZF7g09u"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2522,
+        "media_key": "3_2132452348576534529",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZf-HOFaEAE_0IB.jpg",
+        "width": 1094
+      },
+      {
+        "height": 2573,
+        "media_key": "3_2132452356482793472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZf-HriaAAA1gbh.jpg",
+        "width": 1120
+      },
+      {
+        "height": 2530,
+        "media_key": "3_2132452364049403904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZf-IHubUAAuaat.jpg",
+        "width": 1092
+      },
+      {
+        "height": 1221,
+        "media_key": "3_2132452371527782400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZf-IjlaUAA9_KW.jpg",
+        "width": 1221
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132452348576534529"
+          ],
+          "media_source_tweet_id": [
+            "2132452377810911735"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2132488455158730951",
+        "created_at": "2026-12-14T14:50:42.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:50:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132488455158730951"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "746958386080550914",
+              "start": 3,
+              "username": "Marinahls6767"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hzuZF7g09u",
+              "end": 122,
+              "expanded_url": "https://x.com/Marinahls6767/status/2132452377810911735/photo/1",
+              "media_key": "3_2132452348576534529",
+              "start": 99,
+              "url": "https://t.co/hzuZF7g09u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132488455158730951",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132452348576534529"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132452377810911735",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Marinahls6767: 求筹钱求救助❗猫咪这集可能真神经痛❗好好的的猫咪突然瘸腿走路一瘸一拐去拍x光片和一周的止痛药真的已经花光我所有的钱，下周的药钱和欠的尾款快要把我逼死了。救救我 https://t.co/hzuZF7g09u"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132452348576534529",
+            "3_2132452356482793472",
+            "3_2132452364049403904",
+            "3_2132452371527782400"
+          ]
+        },
+        "author_id": "746958386080550914",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2132452377810911735",
+        "created_at": "2026-12-14T12:27:20.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T13:27:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132452377810911735"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hzuZF7g09u",
+              "end": 103,
+              "expanded_url": "https://x.com/Marinahls6767/status/2132452377810911735/photo/1",
+              "media_key": "3_2132452348576534529",
+              "start": 80,
+              "url": "https://t.co/hzuZF7g09u"
+            },
+            {
+              "display_url": "pic.x.com/hzuZF7g09u",
+              "end": 103,
+              "expanded_url": "https://x.com/Marinahls6767/status/2132452377810911735/photo/2",
+              "media_key": "3_2132452356482793472",
+              "start": 80,
+              "url": "https://t.co/hzuZF7g09u"
+            },
+            {
+              "display_url": "pic.x.com/hzuZF7g09u",
+              "end": 103,
+              "expanded_url": "https://x.com/Marinahls6767/status/2132452377810911735/photo/3",
+              "media_key": "3_2132452364049403904",
+              "start": 80,
+              "url": "https://t.co/hzuZF7g09u"
+            },
+            {
+              "display_url": "pic.x.com/hzuZF7g09u",
+              "end": 103,
+              "expanded_url": "https://x.com/Marinahls6767/status/2132452377810911735/photo/4",
+              "media_key": "3_2132452371527782400",
+              "start": 80,
+              "url": "https://t.co/hzuZF7g09u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132452377810911735",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132452348576534529"
+          },
+          {
+            "media_key": "3_2132452356482793472"
+          },
+          {
+            "media_key": "3_2132452364049403904"
+          },
+          {
+            "media_key": "3_2132452371527782400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 299,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "求筹钱求救助❗猫咪这集可能真神经痛❗好好的的猫咪突然瘸腿走路一瘸一拐去拍x光片和一周的止痛药真的已经花光我所有的钱，下周的药钱和欠的尾款快要把我逼死了。救救我 https://t.co/hzuZF7g09u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley @quasarne",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              },
+              {
+                "end": 160,
+                "start": 151,
+                "username": "quasarne"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spd.de",
+                "end": 23,
+                "expanded_url": "https://www.spd.de",
+                "start": 0,
+                "url": "https://t.co/oEVE8MFkHI"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2132488455158730951",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1796853104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129827080707940352/1XoKbH7l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5147,
+          "following_count": 2326,
+          "like_count": 46897,
+          "listed_count": 35,
+          "media_count": 2445,
+          "tweet_count": 27009
+        },
+        "url": "https://t.co/oEVE8MFkHI",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-26T06:48:52.000Z",
+        "description": "无名氏一枚\n09 抑郁 精神病 割手 抽烟 中职生 \n爱姐姐有姐姐爱我呀´ₒ⦁⩊⦁ₒ`\n,很好相处，请和我玩！",
+        "id": "746958386080550914",
+        "is_identity_verified": false,
+        "location": "大肠",
+        "most_recent_tweet_id": "2132454872624873530",
+        "name": "-4°",
+        "pinned_tweet_id": "2131212098349002965",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/746958386080550914/1792588430",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113264371539591168/0oLOvRbG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 251,
+          "following_count": 274,
+          "like_count": 2186,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 628
+        },
+        "url": "",
+        "username": "Marinahls6767",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

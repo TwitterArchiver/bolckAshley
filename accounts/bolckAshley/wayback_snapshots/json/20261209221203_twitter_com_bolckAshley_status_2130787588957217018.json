@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130732352972189696"
+      ],
+      "media_source_tweet_id": [
+        "2130732589095047235"
+      ]
+    },
+    "author_id": "1649365408779214848",
+    "conversation_id": "2130787588957217018",
+    "created_at": "2026-12-09T22:12:03.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T23:12:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130787588957217018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1627905570",
+          "start": 3,
+          "username": "ManuelaSchwesig"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Yo0n4VixLE",
+          "end": 87,
+          "expanded_url": "https://x.com/ManuelaSchwesig/status/2130732589095047235/video/1",
+          "media_key": "13_2130732352972189696",
+          "start": 64,
+          "url": "https://t.co/Yo0n4VixLE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130787588957217018",
+    "lang": "de",
+    "media_metadata": [
+      {
+        "media_key": "13_2130732352972189696"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 139
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130732589095047235",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ManuelaSchwesig: Für eine SPD mit Herz, Haltung und Mut. ❤️ https://t.co/Yo0n4VixLE"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 484791,
+        "height": 1280,
+        "media_key": "13_2130732352972189696",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130732352972189696/img/q_gXZvtPNtdkOf2C.jpg",
+        "public_metrics": {
+          "view_count": 104602
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130732352972189696/vid/avc1/320x568/vEMAiy1JdXM6eqWV.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130732352972189696/vid/avc1/480x852/2pFx3kZEusuvMfJm.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130732352972189696/vid/avc1/720x1280/pgBtBfoXAmLCCHRX.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130732352972189696/pl/epTD-KB9M2L45Ihc.m3u8?v=9a7"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130732352972189696"
+          ],
+          "media_source_tweet_id": [
+            "2130732589095047235"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "conversation_id": "2130787588957217018",
+        "created_at": "2026-12-09T22:12:03.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T23:12:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130787588957217018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1627905570",
+              "start": 3,
+              "username": "ManuelaSchwesig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Yo0n4VixLE",
+              "end": 87,
+              "expanded_url": "https://x.com/ManuelaSchwesig/status/2130732589095047235/video/1",
+              "media_key": "13_2130732352972189696",
+              "start": 64,
+              "url": "https://t.co/Yo0n4VixLE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130787588957217018",
+        "lang": "de",
+        "media_metadata": [
+          {
+            "media_key": "13_2130732352972189696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 139
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130732589095047235",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ManuelaSchwesig: Für eine SPD mit Herz, Haltung und Mut. ❤️ https://t.co/Yo0n4VixLE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130732352972189696"
+          ]
+        },
+        "author_id": "1627905570",
+        "conversation_id": "2130732589095047235",
+        "created_at": "2026-12-09T18:33:30.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T19:33:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130732589095047235"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Yo0n4VixLE",
+              "end": 66,
+              "expanded_url": "https://x.com/ManuelaSchwesig/status/2130732589095047235/video/1",
+              "media_key": "13_2130732352972189696",
+              "start": 43,
+              "url": "https://t.co/Yo0n4VixLE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130732589095047235",
+        "lang": "de",
+        "media_metadata": [
+          {
+            "media_key": "13_2130732352972189696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 134,
+          "impression_count": 209542,
+          "like_count": 1121,
+          "quote_count": 175,
+          "reply_count": 961,
+          "retweet_count": 139
+        },
+        "reply_settings": "everyone",
+        "text": "Für eine SPD mit Herz, Haltung und Mut. ❤️ https://t.co/Yo0n4VixLE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n愛しい人♥️：@odermadoka\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley @quasarne",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "odermadoka"
+              },
+              {
+                "end": 109,
+                "start": 99,
+                "username": "yuki40582"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 150,
+                "start": 136,
+                "username": "Fellow_Ashley"
+              },
+              {
+                "end": 160,
+                "start": 151,
+                "username": "quasarne"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spd.de",
+                "end": 23,
+                "expanded_url": "https://www.spd.de",
+                "start": 0,
+                "url": "https://t.co/oEVE8MFkHI"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2130787588957217018",
+        "name": "アシェー🍛",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1796853104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129827080707940352/1XoKbH7l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4970,
+          "following_count": 2303,
+          "like_count": 46635,
+          "listed_count": 35,
+          "media_count": 2429,
+          "tweet_count": 26846
+        },
+        "url": "https://t.co/oEVE8MFkHI",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-07-28T13:49:01.000Z",
+        "description": "Ministerpräsidentin von Mecklenburg-Vorpommern und Landesvorsitzende der SPD MV",
+        "id": "1627905570",
+        "is_identity_verified": false,
+        "location": "Schwerin, Deutschland",
+        "most_recent_tweet_id": "2130732589095047235",
+        "name": "Manuela Schwesig",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1627905570/1696165969",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078755731927429120/jNelXGLj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149855,
+          "following_count": 756,
+          "like_count": 4005,
+          "listed_count": 828,
+          "media_count": 3725,
+          "tweet_count": 12118
+        },
+        "url": "",
+        "username": "ManuelaSchwesig",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
